@@ -27,11 +27,12 @@ It preserves sender/receiver labels, timestamps, shared links, media notes, and 
 
 ## Setup (Chrome Extension — 30 Seconds)
 
-1. **Unzip** `Rexport.zip` anywhere easy to find (for example, inside `Downloads`).
-2. Open Google Chrome and go to `chrome://extensions`.
-3. Turn ON **Developer mode** (toggle in the top-right corner).
-4. Click **Load unpacked** and select the unzipped `ig-chat-scraper` folder (the one containing `manifest.json`).
-5. Optional: Click the puzzle-piece icon in Chrome's toolbar and pin **Rexport**.
+1. **Download** [Rexport.zip](./Rexport.zip) directly to your computer.
+2. **Unzip** `Rexport.zip` anywhere easy to find (for example, inside `Downloads`).
+3. Open Google Chrome and go to `chrome://extensions`.
+4. Turn ON **Developer mode** (toggle in the top-right corner).
+5. Click **Load unpacked** and select the unzipped `ig-chat-scraper` folder (the one containing `manifest.json`).
+6. Optional: Click the puzzle-piece icon in Chrome's toolbar and pin **Rexport**.
 
 ---
 
