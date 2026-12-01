@@ -30,3 +30,14 @@ If you don't want to load an unpacked extension:
 2. Open DevTools Console (`Cmd + Option + J` on Mac, `Ctrl + Shift + J` on Windows).
 3. If Chrome warns about pasting, type `allow pasting` and press Enter.
 4. Paste the contents of `console-scraper.js` and press Enter. Click **Stop & Save** in the floating HUD once the chat reaches the top.
+---
+
+## Support & Donations
+
+Help me keep this project **FREE and open to everyone**.
+
+If you find this tool useful, consider supporting its continued development and maintenance.
+
+- **Support via PayPal:** https://paypal.me/JOHANNESWONG888
+
+Every contribution is greatly appreciated. Thank you for supporting this project!
