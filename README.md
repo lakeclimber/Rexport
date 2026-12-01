@@ -41,3 +41,11 @@ If you find this tool useful, consider supporting its continued development and 
 - **Support via PayPal:** https://paypal.me/JOHANNESWONG888
 
 Every contribution is greatly appreciated. Thank you for supporting this project!
+
+---
+
+## Contacts
+
+Have questions, feedback, or suggestions? Feel free to reach out to me on Instagram.
+
+- **Instagram:** https://www.instagram.com/lakeclimber/
