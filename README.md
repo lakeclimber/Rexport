@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/banner.png" width="100%" alt="Rexport">
-</p>
-
 <h1 align="center">Rexport</h1>
 
 <p align="center">
@@ -9,11 +5,6 @@
   <br>
   Created by Johannes Wong
 </p>
-
-# Rexport
-### Instagram Direct Message Exporter for AI Analysis
-
-**Author:** Johannes Wong
 
 Rexport extracts entire Instagram Direct conversations from your already-logged-in Chrome browser and exports them into clean, readable `.txt` files.
 
@@ -76,11 +67,7 @@ If you find this tool useful, consider supporting its continued development and 
 
 - **Support via PayPal:** https://paypal.me/JOHANNESWONG888
 
----
-
-## Support Rexport
-
-If you find Rexport useful, consider buying me a coffee!
+Duitnow option
 
 <p align="center">
   <img src="Buy%20Me%20A%20Coffee.jpg" width="200" alt="Buy Me A Coffee">
