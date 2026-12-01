@@ -16,6 +16,13 @@ It preserves sender/receiver labels, timestamps, shared links, media notes, and 
 
 ---
 
+## Versions
+
+- **Rexport** – Instagram chat scraper. 
+- **rexport alpha v2** – More features, but still in testing mode. 
+
+---
+
 ## Features
 
 - **Full Conversation Extraction** – Automatically scrolls through conversations to retrieve older messages.
