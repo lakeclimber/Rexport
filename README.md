@@ -1,5 +1,9 @@
-<h1 align="center">Rexport</h1>
+<p align="center">
+  <img src="logo.png" width="200" alt="logo">
+</p>
 
+<p align="center">
+  
 <p align="center">
   Instagram Direct Message Exporter for AI Analysis
   <br>
