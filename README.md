@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/rexport-logo.jpg" width="160" alt="Rexport Logo">
+  <img src="Logo.jpg" width="160" alt="Rexport Logo">
 </p>
 
 <h1 align="center">Rexport — IG Suite</h1>
