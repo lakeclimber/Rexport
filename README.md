@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Logo.jpg" width="160" alt="Rexport Logo">
+  <img src="Logo.png" width="160" alt="Rexport Logo">
 </p>
 
 <h1 align="center">Rexport — IG Suite</h1>
@@ -106,7 +106,7 @@ Help keep Rexport **FREE and open to everyone**. If you find this tool useful, c
 - **DuitNow / Malaysia National QR:**
 
 <p align="center">
-  <img src="assets/support-qr.jpg" width="220" alt="Buy Me A Coffee - Malaysia National QR">
+  <img src="Buy Me A Coffee.jpg" width="220" alt="Buy Me A Coffee - Malaysia National QR">
 </p>
 
 Every contribution is greatly appreciated. Thank you!
