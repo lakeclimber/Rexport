@@ -12,56 +12,68 @@
 
 # Rexport — Social Suite
 
-A local-first Chrome extension that archives your chats into a private, searchable "tree".
-Instagram DMs and WhatsApp chats become leaves on a tree; Gmail and Telegram are coming-soon scenes.
+Rexport is a local-first Chrome extension for archiving and working with Instagram DMs and WhatsApp chats, with Instagram account tools and plant-themed preview hubs for Gmail and Telegram.
 
-**Status: V5 (work in progress).** Instagram and WhatsApp work. Gmail and Telegram are UI previews only.
+**Status: V10 (work in progress).** Instagram and WhatsApp features are available. Gmail and Telegram are preview hubs; live account synchronization is not implemented.
 
-> **Privacy:** Rexport has no backend. Scraping, storage, and exports all happen inside your own
-> Chrome browser using your existing logins. Nothing is uploaded anywhere.
+> **Privacy:** Rexport has no backend. Scraping, storage, and exports run inside your Chrome browser using your existing logins. Nothing is uploaded to a Rexport server. Use the AI Bridge only when you choose to send content to an external AI service.
 
 ---
 
-## Install (30 seconds)
+## Install
 
-1. Unzip the project anywhere (e.g. `Downloads`).
+1. Unzip the project.
 2. Open Chrome and go to `chrome://extensions`.
-3. Turn on **Developer mode** (top right).
-4. Click **Load unpacked** and select the `Rexport_V5` folder (the one containing `manifest.json`).
+3. Turn on **Developer mode**.
+4. Click **Load unpacked** and select the `Rexport_V10` folder containing `manifest.json`.
 5. Optional: pin **Rexport** from the puzzle-piece menu.
-6. After updating files, click the reload icon on the extension card.
+6. After changing the extension files, click the reload icon on its extension card.
+
+**Requirement:** Chrome 111 or newer.
 
 ## Features
 
-| Platform | State | What it does |
+| Platform / Tool | State | What it does |
 |---|---|---|
-| Instagram | Working | Scrolls a DM thread to the top and saves it to the private Local Archive; Local Archive viewer with chat bubbles; followers tools; heartbeat; export to TXT/HTML/PDF |
-| WhatsApp | Working | Import an exported `.txt` / iPhone `.zip`, or capture a chat from WhatsApp Web; Read, Reply drafts, Situation breakdown; send prompt to ChatGPT / Claude / Gemini |
-| Gmail | Preview only | Bird-and-nest scene, no live sync |
-| Telegram | Preview only | Boat-and-water scene, no live sync |
+| Instagram DM Scraper | Available | Extracts a conversation from Instagram Direct and saves it to the Local Archive; includes a standalone console-scraper option |
+| Local Archive | Available | Stores captured chats locally, lets you browse conversations and search within a selected chat, with modern and classic viewer layouts |
+| Followers & Unfollowers | Available | Analyzes followers, following, accounts that do or do not follow back; supports saved/imported data, filtering, and selected-account unfollow actions |
+| Instagram Insights | Available | Collects visible account insights and post metrics from Instagram Insights pages |
+| Idle Heartbeat | Available | Optional Instagram activity/heartbeat feature |
+| Export / Converter | Available | Export supported chat data as TXT, HTML, or PDF |
+| WhatsApp | Available | Import exported WhatsApp `.txt` files or iPhone `.zip` exports, or capture a chat from WhatsApp Web; includes chat reading, reply drafts, situation breakdown, and AI prompt handoff |
+| AI Bridge | Available | Prepare selected chat content for ChatGPT, Claude, or Gemini; phone numbers are hidden in AI prompts by default and prompts can be limited to the last N messages |
+| Gmail | Preview only | Plant-themed hub preview; no live Gmail sync |
+| Telegram | Preview only | Plant-themed hub preview; no live Telegram sync |
 
-### Using it
-- Click the Rexport icon, then **Open Dashboard**.
-- Switch platforms with the carousel at the top, **Alt + Left/Right**, or by swiping.
-- **WhatsApp:** Dashboard, WhatsApp, **Import WhatsApp chat** (choose which participant is you, pick a branch, **Plant leaf**). Or open `web.whatsapp.com`, open a chat, and click **Capture this chat**.
-- **Instagram:** open `https://www.instagram.com/direct/t/...`, click **Extract Whole Chat**, and when the chat reaches the top click **Stop & Save**.
-- **Zero-install option:** paste `console-scraper.js` into the DevTools console on an Instagram chat tab.
+## Using Rexport
 
-Phone numbers are hidden in AI prompts by default, and only the last N messages are included.
+- Click the Rexport extension icon, then **Open Dashboard**.
+- Switch platforms using the carousel at the top, **Alt + Left/Right**, or swiping.
+- **Instagram DMs:** Open an Instagram Direct conversation (`https://www.instagram.com/direct/t/...`) and use **Extract Whole Chat**. When the conversation has reached the top, choose **Stop & Save** to store it in the Local Archive.
+- **Local Archive:** Open the archive from the dashboard to browse saved conversations.
+- **WhatsApp import:** In the WhatsApp hub, choose **Import WhatsApp chat**, select the exported `.txt` or `.zip`, identify which participant is you, choose a branch, then **Plant leaf**.
+- **WhatsApp Web capture:** Open `web.whatsapp.com`, open a conversation, and choose **Capture this chat**.
+- **Followers analysis:** Open the Followers & Unfollowers tool, analyze the logged-in account or enter a profile, or load a previously exported file.
+- **Standalone Instagram scraper:** For the zero-install workflow, paste `console-scraper.js` into the DevTools console on an Instagram chat tab.
+
+Some Instagram and WhatsApp functions depend on the relevant website being logged in and open in the same Chrome profile.
 
 ## Project layout
 
 | File | Role |
 |---|---|
-| `manifest.json`, `background.js`, `popup.*` | Extension shell, service worker, popup |
-| `dashboard.html/js`, `scenes.css`, `wa.css` | Main dashboard, carousel, tree UI |
-| `tree-scene.js` | New sapling-to-tree + knock-over rocks renderer (`window.RexportTree`) |
-| `scene-gmail.js`, `scene-telegram.js` | Preview scenes for the two coming-soon platforms |
-| `wa-parser.js`, `wa-ui.js`, `wa-web-capture.js` | WhatsApp import, UI, WhatsApp Web capture |
-| `content.js`, `core.js`, `console-scraper.js` | Instagram DM scraping |
-| `archive-store.js`, `archive-ui.*` | Local Archive storage and viewer |
-| `ai-bridge.js`, `export-utils.js` | Paste-to-AI and TXT/HTML/PDF export |
-| `followers*`, `heartbeat.js`, `insights*` | Instagram extras |
+| `manifest.json`, `background.js`, `popup.html/js/css` | Chrome extension manifest, service worker, and popup |
+| `dashboard.html/js`, `scenes.css`, `plant-hub.css/js` | Main dashboard, platform hubs, and plant-themed UI |
+| `tree-scene.js` | Tree scene renderer |
+| `content.js`, `core.js`, `console-scraper.js` | Instagram DM extraction |
+| `archive-store.js`, `archive-ui.html/js` | Local Archive storage and viewer |
+| `followers.js`, `followers-ui.html/js` | Followers/following analysis and actions |
+| `heartbeat.js` | Instagram heartbeat feature |
+| `insights.js`, `insights-wa.js`, `insights-net.js` | Instagram Insights collection and processing |
+| `wa-parser.js`, `wa-ui.js`, `wa-web-capture.js`, `wa.css` | WhatsApp import, interface, and Web capture |
+| `ai-bridge.js`, `export-utils.js` | AI prompt handoff and chat exports |
+| `dino-theme.js` | Dino theme styling support |
 
 ---
 
