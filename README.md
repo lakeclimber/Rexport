@@ -14,6 +14,10 @@
 
 Rexport is a local-first Chrome extension for archiving and working with Instagram DMs and WhatsApp chats, with Instagram account tools and plant-themed preview hubs for Gmail and Telegram.
 
+<p align="center">
+  <img src="Rexport Desktop.png" width="250" alt="Rexport Desktop.png">
+</p>
+
 **Status: V10 (work in progress).** Instagram and WhatsApp features are available. Gmail and Telegram are preview hubs; live account synchronization is not implemented.
 
 > **Privacy:** Rexport has no backend. Scraping, storage, and exports run inside your Chrome browser using your existing logins. Nothing is uploaded to a Rexport server. Use the AI Bridge only when you choose to send content to an external AI service.
