@@ -14,6 +14,16 @@
 
 ---
 
+## Setup (Chrome Extension — 30 Seconds)
+
+1. **Download** [Rexport_V3.zip](./Rexport.zip) to your computer.
+2. **Unzip** `Rexport.zip` anywhere easy to find (for example, inside `Downloads`).
+3. Open Google Chrome and navigate to `chrome://extensions`.
+4. Turn ON **Developer mode** (toggle in the top-right corner).
+5. Click **Load unpacked** and select the extracted folder containing `manifest.json`.
+6. *(Optional)* Click the puzzle-piece icon in Chrome's toolbar and pin **Rexport — IG Suite**.
+---
+
 ## What's New in v2.0.0
 
 Rexport has evolved from a single chat scraper into a complete **5-Node Interactive Hub Dashboard**:
@@ -51,17 +61,6 @@ Rexport has evolved from a single chat scraper into a complete **5-Node Interact
 
 ### 5. Local HTML / PDF / TXT Converter
 - **100% Offline & CSP-Compliant:** Generates standalone `.html` reports (with print stylesheets) and valid multi-page PDF 1.4 documents directly in the browser—zero third-party libraries or external uploads.
-
----
-
-## Setup (Chrome Extension — 30 Seconds)
-
-1. **Download** [Rexport.zip](./Rexport.zip) to your computer.
-2. **Unzip** `Rexport.zip` anywhere easy to find (for example, inside `Downloads`).
-3. Open Google Chrome and navigate to `chrome://extensions`.
-4. Turn ON **Developer mode** (toggle in the top-right corner).
-5. Click **Load unpacked** and select the extracted folder containing `manifest.json`.
-6. *(Optional)* Click the puzzle-piece icon in Chrome's toolbar and pin **Rexport — IG Suite**.
 
 ---
 
