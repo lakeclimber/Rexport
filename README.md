@@ -16,7 +16,7 @@
 
 ## Setup (Chrome Extension — 30 Seconds)
 
-1. **Download** [Rexport_V3.zip](./Rexport.zip) to your computer.
+1. **Download** [Rexport_V3.zip](./Rexport_V3.zip) to your computer.
 2. **Unzip** `Rexport.zip` anywhere easy to find (for example, inside `Downloads`).
 3. Open Google Chrome and navigate to `chrome://extensions`.
 4. Turn ON **Developer mode** (toggle in the top-right corner).
