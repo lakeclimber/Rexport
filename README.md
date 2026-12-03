@@ -1,10 +1,4 @@
-from pathlib import Path
-import zipfile, shutil, os
-
-base = Path("/mnt/data/Rexport_V12_16_1_updated/Rexport_V12_16_1")
-base.mkdir(parents=True, exist_ok=True)
-
-readme = """<p align="center">
+<p align="center">
   <img src="Logo.png" width="160" alt="Rexport Logo">
 </p>
 
@@ -108,20 +102,3 @@ Help keep Rexport **FREE and open to everyone**. If you find this tool useful, c
 </p>
 
 Every contribution is greatly appreciated. Thank you!
-"""
-
-# Write the standalone README and the project copy.
-out_readme = Path("/mnt/data/README_Rexport_GitHub.md")
-out_readme.write_text(readme, encoding="utf-8")
-(base / "README.md").write_text(readme, encoding="utf-8")
-
-# Rebuild the distributable archive from the updated project folder.
-zip_path = Path("/mnt/data/Rexport_V12_16_1_GitHub_README.zip")
-with zipfile.ZipFile(zip_path, "w", compression=zipfile.ZIP_DEFLATED) as zf:
-    for p in sorted(base.rglob("*")):
-        if p.is_file():
-            zf.write(p, p.relative_to(base.parent))
-
-print(f"Updated README: {out_readme}")
-print(f"Updated project ZIP: {zip_path}")
-print("Note: screenshot and logo image files are referenced by their exact filenames; they were not present in the project folder to bundle.")
