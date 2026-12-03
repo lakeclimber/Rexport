@@ -1,10 +1,14 @@
-&#x20;\<p align="center">
-&#x20; \<img src="Logo.png" width="160" alt="Rexport Logo">
-\</p>
+ <p align="center">
+  <img src="Logo.png" width="160" alt="Rexport Logo">
+</p>
 
-\<h1 align="center">Rexport — Scraper AI Workspace\</h1>
+<h1 align="center">Rexport — Scraper AI Workspace</h1>
 
-\<p align="center">   \<strong>Multi-Source Data Scraper, Organiser \&amp; AI Bridge for Chrome\</strong>   \<br>   Created by \<strong>Johannes Wong\</strong> \</p>
+<p align="center">
+  <strong>Multi-Source Data Scraper, Organiser &amp; AI Bridge for Chrome</strong>
+  <br>
+  Created by <strong>Johannes Wong</strong>
+</p>
 
 Rexport is a local-first Chrome extension that turns information from social platforms, email, documents, and websites into organised, searchable data that is ready for AI-assisted work.
 
@@ -30,13 +34,13 @@ cd ~/Downloads && curl -L -O https://github.com/lakeclimber/Rexport/raw/refs/hea
 ```
 
 3. Press **Enter** and wait for the download and extraction to finish.
-4. You should now have the extracted `Rexport_V12_16_1` folder in your Downloads directory.
+4. The extracted `Rexport_V12_16_1` folder will be in your Downloads directory.
 
 ### Option B — Manual Download
 
 1. Visit the [Rexport GitHub Repository](https://github.com/lakeclimber/Rexport).
 2. Find and click `Rexport_V12_16_1.zip`.
-3. Click the **Download** button to download the ZIP file.
+3. Click **Download raw file** to download the ZIP.
 4. Locate the downloaded ZIP file on your computer.
 5. Extract the ZIP file to obtain the `Rexport_V12_16_1` folder.
 
@@ -51,68 +55,68 @@ After completing either download option:
 5. Optional: Pin **Rexport** from Chrome's Extensions menu.
 6. After changing the extension files, click the reload icon on its extension card.
 
----
-
 ## Features
 
 ### Instagram
 
-\<p align="center">   \<img src="Rexport Instagram.png" width="900" alt="Rexport Instagram"> \</p>
+<p align="center">
+  <img src="Rexport Instagram.png" width="900" alt="Rexport Instagram">
+</p>
 
-| Tool                    | What it does                                                                                                                                                                   |
-| ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Instagram DM Scraper    | Extracts conversations from Instagram Direct and saves them to the Local Archive.                                                                                              |
-| Local Archive           | Stores captured chats, lets you browse conversations and search within a selected chat, with the available viewer layouts.                                                     |
-| Followers & Unfollowers | Analyses followers, following, and follow-back status; supports saved or imported data, filtering, and selected-account unfollow actions.                                      |
-| Instagram Insights      | Collects visible account insights and post metrics from Instagram Insights pages.                                                                                              |
-| Idle Heartbeat          | Provides an optional Instagram activity/heartbeat feature.                                                                                                                     |
-| Export / Converter      | Exports supported chat data as TXT, HTML, or PDF.                                                                                                                              |
-| AI Bridge               | Prepares selected conversation content for ChatGPT, Claude, or Gemini. Phone numbers are hidden in AI prompts by default, and prompts can be limited to the latest N messages. |
+| Tool | What it does |
+|---|---|
+| Instagram DM Scraper | Extracts conversations from Instagram Direct and saves them to the Local Archive. |
+| Local Archive | Stores captured chats, lets you browse conversations and search within a selected chat, with the available viewer layouts. |
+| Followers & Unfollowers | Analyses followers, following, and follow-back status; supports saved or imported data, filtering, and selected-account unfollow actions. |
+| Instagram Insights | Collects visible account insights and post metrics from Instagram Insights pages. |
+| Idle Heartbeat | Provides an optional Instagram activity/heartbeat feature. |
+| Export / Converter | Exports supported chat data as TXT, HTML, or PDF. |
+| AI Bridge | Prepares selected conversation content for ChatGPT, Claude, or Gemini. Phone numbers are hidden in AI prompts by default, and prompts can be limited to the latest N messages. |
 
 ### WhatsApp
 
-\<p align="center">
-&#x20; \<img src="Rexport WhatsApp.png" width="900" alt="Rexport WhatsApp">
-\</p>
+<p align="center">
+  <img src="Rexport WhatsApp.png" width="900" alt="Rexport WhatsApp">
+</p>
 
-| Tool                  | What it does                                                               |
-| --------------------- | -------------------------------------------------------------------------- |
-| Chat Import           | Imports exported WhatsApp `.txt` chats or supported iPhone `.zip` exports. |
-| WhatsApp Web Capture  | Captures a conversation directly from WhatsApp Web.                        |
-| Chat Archive & Reader | Lets you browse and read saved conversations in the Local Archive.         |
-| Reply Drafts          | Generates suggested replies using conversation context.                    |
-| Situation Breakdown   | Analyses a conversation and its context.                                   |
-| AI Prompt Handoff     | Prepares selected chat context for ChatGPT, Claude, or Gemini.             |
+| Tool | What it does |
+|---|---|
+| Chat Import | Imports exported WhatsApp `.txt` chats or supported iPhone `.zip` exports. |
+| WhatsApp Web Capture | Captures a conversation directly from WhatsApp Web. |
+| Chat Archive & Reader | Lets you browse and read saved conversations in the Local Archive. |
+| Reply Drafts | Generates suggested replies using conversation context. |
+| Situation Breakdown | Analyses a conversation and its context. |
+| AI Prompt Handoff | Prepares selected chat context for ChatGPT, Claude, or Gemini. |
 
 ### Mail
 
-\<p align="center">
-&#x20; \<img src="Rexport Mail.png" width="900" alt="Rexport Mail">
-\</p>
+<p align="center">
+  <img src="Rexport Mail.png" width="900" alt="Rexport Mail">
+</p>
 
-| Tool             | What it does                                                         |
-| ---------------- | -------------------------------------------------------------------- |
-| Mail Import      | Imports Google Takeout `.mbox` files or `.eml` messages.             |
-| Gmail Capture    | Captures an open Gmail conversation from Gmail in Chrome.            |
-| Inbox Nest       | Lets you browse and search imported or captured email conversations. |
-| Messenger Bird   | Prepares email reply drafts; Rexport does not send emails.           |
-| Attachment Vault | Organises attachments associated with saved mail.                    |
-| Waiting on Reply | Helps track conversations awaiting a response.                       |
-| Mail Insights    | Reviews insights generated from saved email data.                    |
+| Tool | What it does |
+|---|---|
+| Mail Import | Imports Google Takeout `.mbox` files or `.eml` messages. |
+| Gmail Capture | Captures an open Gmail conversation from Gmail in Chrome. |
+| Inbox Nest | Lets you browse and search imported or captured email conversations. |
+| Messenger Bird | Prepares email reply drafts; Rexport does not send emails. |
+| Attachment Vault | Organises attachments associated with saved mail. |
+| Waiting on Reply | Helps track conversations awaiting a response. |
+| Mail Insights | Reviews insights generated from saved email data. |
 
 ### Frost
 
-\<p align="center">
-&#x20; \<img src="Rexport Frost.png" width="900" alt="Rexport Frost">
-\</p>
+<p align="center">
+  <img src="Rexport Frost.png" width="900" alt="Rexport Frost">
+</p>
 
-| Tool                 | What it does                                                                                        |
-| -------------------- | --------------------------------------------------------------------------------------------------- |
-| Document Extraction  | Extracts text from supported PDF, PowerPoint (`.pptx`), Word (`.docx`), HTML, and plain-text files. |
-| Website Scraper      | Captures website content using the Rexport in-page scraper.                                         |
-| Text Vault           | Saves and organises extracted text.                                                                 |
-| Cross-Feature Search | Searches across saved Instagram, WhatsApp, Mail, and Frost content.                                 |
-| Send to AI           | Prepares selected material for ChatGPT, Claude, or Gemini for further analysis.                     |
+| Tool | What it does |
+|---|---|
+| Document Extraction | Extracts text from supported PDF, PowerPoint (`.pptx`), Word (`.docx`), HTML, and plain-text files. |
+| Website Scraper | Captures website content using the Rexport in-page scraper. |
+| Text Vault | Saves and organises extracted text. |
+| Cross-Feature Search | Searches across saved Instagram, WhatsApp, Mail, and Frost content. |
+| Send to AI | Prepares selected material for ChatGPT, Claude, or Gemini for further analysis. |
 
 ---
 
@@ -135,8 +139,8 @@ Help keep Rexport **FREE and open to everyone**. If you find this tool useful, c
 - **Support via PayPal:** [paypal.me/JOHANNESWONG888](https://paypal.me/JOHANNESWONG888)
 - **DuitNow / Malaysia National QR:**
 
-\<p align="center">
-&#x20; \<img src="Buy Me A Coffee.jpg" width="220" alt="DuitNow / Malaysia National QR">
-\</p>
+<p align="center">
+  <img src="Buy Me A Coffee.jpg" width="220" alt="DuitNow / Malaysia National QR">
+</p>
 
 Every contribution is greatly appreciated. Thank you!
