@@ -1,4 +1,6 @@
- <p align="center">
+
+
+<p align="center">
   <img src="Logo.png" width="160" alt="Rexport Logo">
 </p>
 
@@ -8,6 +10,10 @@
   <strong>Multi-Source Data Scraper, Organiser &amp; AI Bridge for Chrome</strong>
   <br>
   Created by <strong>Johannes Wong</strong>
+</p>
+
+<p align="center">
+  <img src="Start%20Page.png" width="900" alt="Rexport Start Page">
 </p>
 
 Rexport is a local-first Chrome extension that turns information from social platforms, email, documents, and websites into organised, searchable data that is ready for AI-assisted work.
@@ -20,78 +26,49 @@ Capture or import content, organise it in local archives and vaults, explore the
 
 **Requirement:** Google Chrome 111 or newer.
 
-Choose one of the following download methods.
-
-### Option A — Terminal Download (Mac)
-
-The quickest way to download and extract Rexport directly into your Downloads folder.
-
-1. Open **Terminal** on your Mac.
-2. Copy and paste the following command:
-
-```bash
-cd ~/Downloads && curl -L -O https://github.com/lakeclimber/Rexport/raw/refs/heads/main/Rexport_V12_16_1.zip && unzip Rexport_V12_16_1.zip
-```
-
-3. Press **Enter** and wait for the download and extraction to finish.
-4. The extracted `Rexport_V12_16_1` folder will be in your Downloads directory.
-
-### Option B — Manual Download
-
-1. Visit the [Rexport GitHub Repository](https://github.com/lakeclimber/Rexport).
-2. Find and click `Rexport_V12_16_1.zip`.
-3. Click **Download raw file** to download the ZIP.
-4. Locate the downloaded ZIP file on your computer.
-5. Extract the ZIP file to obtain the `Rexport_V12_16_1` folder.
-
-### Load Rexport into Chrome
-
-After completing either download option:
-
-1. Open Google Chrome and go to `chrome://extensions`.
-2. Turn on **Developer mode**.
-3. Click **Load unpacked**.
-4. Select the extracted `Rexport_V12_16_1` folder containing `manifest.json`.
-5. Optional: Pin **Rexport** from Chrome's Extensions menu.
-6. After changing the extension files, click the reload icon on its extension card.
+1. Download `Rexport_V13.9.7.zip` from this repository.
+2. Extract the ZIP file.
+3. Open Chrome and go to `chrome://extensions`.
+4. Turn on **Developer mode**.
+5. Click **Load unpacked** and select the extracted Rexport folder containing `manifest.json`.
+6. Optional: pin **Rexport** from Chrome's Extensions menu.
+7. After changing the extension files, click the reload icon on its extension card.
 
 ## Features
 
 ### Instagram
 
 <p align="center">
-  <img src="Rexport Instagram.png" width="900" alt="Rexport Instagram">
+  <img src="Instagram.png" width="900" alt="Rexport Instagram">
 </p>
 
 | Tool | What it does |
 |---|---|
 | Instagram DM Scraper | Extracts conversations from Instagram Direct and saves them to the Local Archive. |
-| Local Archive | Stores captured chats, lets you browse conversations and search within a selected chat, with the available viewer layouts. |
+| Local Archive | Stores captured chats, lets you browse conversations and search within a selected chat. |
 | Followers & Unfollowers | Analyses followers, following, and follow-back status; supports saved or imported data, filtering, and selected-account unfollow actions. |
 | Instagram Insights | Collects visible account insights and post metrics from Instagram Insights pages. |
-| Idle Heartbeat | Provides an optional Instagram activity/heartbeat feature. |
 | Export / Converter | Exports supported chat data as TXT, HTML, or PDF. |
 | AI Bridge | Prepares selected conversation content for ChatGPT, Claude, or Gemini. Phone numbers are hidden in AI prompts by default, and prompts can be limited to the latest N messages. |
 
 ### WhatsApp
 
 <p align="center">
-  <img src="Rexport WhatsApp.png" width="900" alt="Rexport WhatsApp">
+  <img src="Whatsapp.png" width="900" alt="Rexport WhatsApp">
 </p>
 
 | Tool | What it does |
 |---|---|
 | Chat Import | Imports exported WhatsApp `.txt` chats or supported iPhone `.zip` exports. |
-| WhatsApp Web Capture | Captures a conversation directly from WhatsApp Web. |
+| WhatsApp Web Capture | Captures conversations directly from WhatsApp Web, including currently rendered messages in short chats. |
 | Chat Archive & Reader | Lets you browse and read saved conversations in the Local Archive. |
-| Reply Drafts | Generates suggested replies using conversation context. |
-| Situation Breakdown | Analyses a conversation and its context. |
+| AI Bridge | Provides reply drafting and situation breakdown using conversation context. |
 | AI Prompt Handoff | Prepares selected chat context for ChatGPT, Claude, or Gemini. |
 
-### Mail
+### Gmail
 
 <p align="center">
-  <img src="Rexport Mail.png" width="900" alt="Rexport Mail">
+  <img src="Gmail.png" width="900" alt="Rexport Gmail">
 </p>
 
 | Tool | What it does |
@@ -107,28 +84,56 @@ After completing either download option:
 ### Frost
 
 <p align="center">
-  <img src="Rexport Frost.png" width="900" alt="Rexport Frost">
+  <img src="Frost.png" width="900" alt="Rexport Frost">
 </p>
 
 | Tool | What it does |
 |---|---|
 | Document Extraction | Extracts text from supported PDF, PowerPoint (`.pptx`), Word (`.docx`), HTML, and plain-text files. |
 | Website Scraper | Captures website content using the Rexport in-page scraper. |
-| Text Vault | Saves and organises extracted text. |
-| Cross-Feature Search | Searches across saved Instagram, WhatsApp, Mail, and Frost content. |
-| Send to AI | Prepares selected material for ChatGPT, Claude, or Gemini for further analysis. |
+| Universal Vault | Stores and organises documents, extracted text, and saved content in one place. |
+| Cross-Feature Search | Searches across saved Instagram, WhatsApp, Gmail, and Frost content. |
+| AI Bridge | Prepares selected material for ChatGPT, Claude, or Gemini. |
+| Exam Prep | A dedicated study dashboard for preparing study guides, flashcards, quizzes, and mock exams from uploaded learning materials. |
 
----
+### Universal Vault
 
-## Author & Contact
+<p align="center">
+  <img src="Universal%20Vault.png" width="900" alt="Rexport Universal Vault">
+</p>
 
-**Johannes Wong**
+Universal Vault brings saved content and imported documents together in one searchable archive.
 
-Rexport is independently developed and maintained. Have questions, feedback, bug reports, or feature suggestions? Feel free to get in touch.
+- Organise saved conversations, documents, and extracted content.
+- Search and filter stored material.
+- Retain original uploaded files alongside extracted text.
+- Access saved content across supported Rexport features.
 
-- **Instagram:** [@lakeclimber](https://www.instagram.com/lakeclimber/)
+### Exam Prep
 
-Your feedback and suggestions are always welcome and help shape the future development of Rexport.
+<p align="center">
+  <img src="Exam%20Prep.png" width="900" alt="Rexport Exam Prep">
+</p>
+
+Exam Prep is an integrated study workspace accessible through the Frost dashboard.
+
+- Import PDF, PPTX, DOCX, HTML, and text materials.
+- Generate study-guide and revision prompts.
+- Prepare flashcards and practice quizzes.
+- Create mock exams and review answers.
+- Send selected study material to supported AI assistants.
+
+### Backup & Encryption
+
+Rexport includes a Backup & Encryption Centre for exporting and restoring archive data.
+
+- Create password-protected encrypted `.rexport` backups.
+- Uses PBKDF2-SHA-256 key derivation and AES-256-GCM encryption.
+- Preview backup contents before restoring.
+- Restore supported archive records without replacing existing records.
+- Supports legacy JSON archive exports.
+
+**Important:** Keep your backup password safe. Encrypted backups cannot be recovered without the correct password.
 
 ---
 
@@ -137,10 +142,11 @@ Your feedback and suggestions are always welcome and help shape the future devel
 Help keep Rexport **FREE and open to everyone**. If you find this tool useful, consider supporting its continued development and maintenance:
 
 - **Support via PayPal:** [paypal.me/JOHANNESWONG888](https://paypal.me/JOHANNESWONG888)
-- **DuitNow / Malaysia National QR:**
+- **DuitNow / Malaysia National QR**
 
 <p align="center">
-  <img src="Buy Me A Coffee.jpg" width="220" alt="DuitNow / Malaysia National QR">
+  <img src="Buy%20Me%20A%20Coffee.jpg" width="220" alt="DuitNow / Malaysia National QR">
 </p>
 
 Every contribution is greatly appreciated. Thank you!
+
