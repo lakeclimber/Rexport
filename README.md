@@ -92,6 +92,18 @@ Capture or import content, organise it in local archives and vaults, explore the
 
 ---
 
+## Author & Contact
+
+**Johannes Wong**
+
+Rexport is independently developed and maintained. Have questions, feedback, bug reports, or feature suggestions? Feel free to get in touch.
+
+- **Instagram:** [@lakeclimber](https://www.instagram.com/lakeclimber/)
+
+Your feedback and suggestions are always welcome and help shape the future development of Rexport.
+
+---
+
 ## Support & Donations
 
 Help keep Rexport **FREE and open to everyone**. If you find this tool useful, consider supporting its continued development and maintenance:
