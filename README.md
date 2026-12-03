@@ -2,15 +2,17 @@
   <img src="Logo.png" width="160" alt="Rexport Logo">
 </p>
 
-<h1 align="center">Rexport — Social Suite</h1>
+<h1 align="center">Rexport — Scraper AI Workspace</h1>
 
 <p align="center">
-  <strong>All-in-One Instagram, WhatsApp &amp; Mail Archive, Data Tools and AI Bridge for Chrome</strong>
+  <strong>Multi-Source Data Scraper, Organiser &amp; AI Bridge for Chrome</strong>
   <br>
   Created by <strong>Johannes Wong</strong>
 </p>
 
-Rexport is a local-first Chrome extension for capturing, importing, archiving, analysing, and working with Instagram conversations, WhatsApp chats, email, and extracted document or website content.
+Rexport is a local-first Chrome extension that turns information from social platforms, email, documents, and websites into organised, searchable data that is ready for AI-assisted work.
+
+Capture or import content, organise it in local archives and vaults, explore the information, and prepare selected context for AI tools such as ChatGPT, Claude, and Gemini.
 
 ---
 
