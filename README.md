@@ -1,132 +1,148 @@
-import zipfile, os, shutil, textwrap
-src="/mnt/data/Rexport_V12_16_1.zip"
+import os, shutil, zipfile, textwrap
 work="/mnt/data/Rexport_V12_16_1_updated"
-if os.path.exists(work): shutil.rmtree(work)
-with zipfile.ZipFile(src) as zf: zf.extractall(work)
 root=os.path.join(work,"Rexport_V12_16_1")
-readme = r'''# Rexport
+readme = r'''<div align="center">
 
-Rexport is a local-first Chrome extension with four main features: **Instagram, WhatsApp, Mail, and Frost**. It helps you capture, organise, search, and work with information from your accounts and the web while keeping the archive in your browser.
+# Rexport
 
-> **Privacy:** Rexport is designed to store captured content locally in your Chrome browser. It does not use a Rexport cloud backend.
+**Your conversations, mail, and research — organised in one private workspace.**
+
+A local-first Chrome extension for Instagram, WhatsApp, Mail, and Frost.
+
+</div>
+
+---
 
 ## Features
 
 ### Instagram
 
-![Rexport Instagram](Rexport%20Instagram.png)
+![Rexport Instagram](./Rexport%20Instagram.png)
 
-- Capture Instagram direct-message conversations into the Local Archive.
-- Read and export archived conversations.
-- Use Turbo Reply or Breakdown with a supported AI provider.
-- Includes Instagram-focused account and activity tools.
+- Capture Instagram DM conversations into your Local Archive.
+- Browse and export saved conversations in TXT, HTML, or PDF.
+- Use Turbo Reply and Turbo Breakdown on supported conversations.
+- Includes Instagram follower tools, heartbeat, and insights.
 
 ### WhatsApp
 
-![Rexport WhatsApp](Rexport%20WhatsApp.png)
+![Rexport WhatsApp](./Rexport%20WhatsApp.png)
 
-- Import exported WhatsApp chats or capture an open conversation from WhatsApp Web.
-- Browse saved conversations in the Local Archive.
-- Draft replies and generate conversation breakdowns.
-- Use Turbo to generate a reply or breakdown from the active conversation.
+- Import WhatsApp chat exports (`.txt` or iPhone `.zip`).
+- Capture conversations directly from WhatsApp Web.
+- Browse saved chats in the Local Archive.
+- Create reply drafts and conversation breakdowns.
+- Send selected conversation context to ChatGPT, Claude, or Gemini.
 
 ### Mail
 
-![Rexport Mail](Rexport%20Mail.png)
+![Rexport Mail](./Rexport%20Mail.png)
 
 - Import Google Takeout `.mbox` files or `.eml` messages.
-- Capture an open Gmail thread from Gmail in the browser.
-- Search and read saved threads in the Inbox Nest.
-- Use Messenger Bird to draft replies. Rexport does not send the email.
+- Capture an open Gmail thread from Gmail in Chrome.
+- Search saved messages in Inbox Nest.
+- Draft replies with Messenger Bird; Rexport does not send emails.
 - Includes Attachment Vault, Waiting on Reply, and Mail Insights.
+- Live Gmail sync is not implemented.
 
 ### Frost
 
-![Rexport Frost](Rexport%20Frost.png)
+![Rexport Frost](./Rexport%20Frost.png)
 
 - Extract text from PDF, PowerPoint (`.pptx`), Word (`.docx`), HTML, and plain-text files.
-- Scrape the content of a website using the Rexport scraper panel.
-- Save captured material in the Text Vault.
-- Search across Instagram, WhatsApp, Mail, and Frost archives.
-- Send saved material to ChatGPT, Claude, or Gemini for study and analysis.
-- Files Vault and Telegram backup are planned, not currently available.
+- Scrape the content of a website using the in-page Rexport panel.
+- Save extracted material in Text Vault.
+- Search across saved chats, mail, and extracted text.
+- Send selected content to ChatGPT, Claude, or Gemini.
+- Files Vault and Telegram archive/backup are planned, not yet available.
+
+---
 
 ## Installation
 
-1. Extract the ZIP file to a folder on your computer.
-2. Open Chrome and visit `chrome://extensions`.
+1. Download and extract this repository.
+2. Open Google Chrome and navigate to `chrome://extensions`.
 3. Enable **Developer mode**.
-4. Select **Load unpacked**.
-5. Choose the extracted `Rexport_V12_16_1` folder (the folder containing `manifest.json`).
-6. To install an update, replace the old project files and click **Reload** on the Rexport extension card.
+4. Click **Load unpacked**.
+5. Select the extracted `Rexport_V12_16_1` folder — the folder containing `manifest.json`.
+6. Optionally pin Rexport using Chrome's Extensions menu.
+
+To install an updated version, replace the project files and click **Reload** on the Rexport extension card.
 
 ## Getting started
 
-1. Click the Rexport icon in Chrome.
+1. Click the Rexport extension icon.
 2. Select **Open Dashboard**.
-3. Choose Instagram, WhatsApp, Mail, or Frost from the platform carousel.
-4. Follow the instructions in the selected feature.
+3. Switch between Instagram, WhatsApp, Mail, and Frost using the platform carousel.
+4. Open the feature you want and follow its on-screen instructions.
 
-### Connecting a scraper
+### Capture from supported websites
 
-For supported sites, open the relevant page in Chrome and click the Rexport toolbar icon. Select **Connect scraper** to open the in-page capture panel. For Frost, use the scraper on a regular website; Instagram, WhatsApp Web, and Gmail have their own capture flows.
+- **Instagram:** Open an Instagram DM conversation and use the Instagram capture controls.
+- **WhatsApp:** Open a conversation in WhatsApp Web and use **Capture this chat**.
+- **Mail:** Open a Gmail conversation and use **Capture this thread**.
+- **Frost:** Open a regular website and use **Connect scraper** from the Rexport toolbar popup.
 
-## Local storage and limitations
+### Import chat and mail files
 
-- Captured data is stored in the browser's local extension storage.
-- Instagram, WhatsApp Web, and Gmail capture depends on the websites' current page structure and your existing logged-in session.
-- Frost extracts text; it does not perform OCR on scanned PDFs.
-- Frost's website scraper reads content already loaded on the page. Content inside inaccessible cross-origin frames or closed shadow roots may not be captured.
-- Mail reply tools create drafts only; they do not send messages.
-- Frost's Files Vault and Telegram backup are not yet implemented.
+- **WhatsApp:** Import an exported `.txt` chat or supported iPhone `.zip` export.
+- **Mail:** Import a Google Takeout `.mbox` file or `.eml` messages.
 
-## Project files
+---
 
-The project includes the Chrome extension manifest, background service worker, dashboard, platform interfaces, parsers, capture scripts, archive storage, and AI bridge. See `CLAUDE_HANDOFF.md` for the development history, implementation notes, and remaining work.
+## Privacy and limitations
+
+Rexport is designed as a local-first extension. Capturing, storage, and exports are handled in your Chrome browser using your existing website sessions; Rexport does not operate its own cloud backend.
+
+- Website capture depends on the current page structure and your logged-in session.
+- Gmail live synchronisation is not implemented; use file import or capture an open thread.
+- Mail reply features create drafts and do not send emails.
+- Frost extracts document text; scanned PDFs that contain only images may not produce extractable text.
+- Frost's website scraper works with content available to the page and may not access restricted cross-origin frames or closed shadow roots.
+- Frost Files Vault and Telegram archive/backup are planned features.
+
+## Project structure
+
+The repository contains the Chrome extension manifest, background service worker, dashboard, platform interfaces, parsers, capture scripts, local archive storage, and AI bridge.
+
+For implementation history, development notes, and remaining work, see [`CLAUDE_HANDOFF.md`](./CLAUDE_HANDOFF.md).
 
 ## Roadmap
 
 | Feature | Status |
 |---|---|
-| Instagram capture, archive, exports, and Turbo tools | Available |
-| WhatsApp import, web capture, archive, and Turbo tools | Available |
+| Instagram capture, Local Archive, exports, and Turbo tools | Available |
+| WhatsApp import, WhatsApp Web capture, Local Archive, and Turbo tools | Available |
 | Mail import, Gmail thread capture, Inbox Nest, and insights | Available |
-| Frost file extraction, website scraping, Text Vault, cross-platform Search, and Send to AI | Available |
+| Frost document extraction, website scraping, Text Vault, Search, and Send to AI | Available |
 | Frost Files Vault | Planned |
-| Frost Telegram backup | Planned |
-| Unified search improvements across archived conversations and mail | In progress |
+| Frost Telegram archive/backup | Planned |
+| Live Gmail sync | Not implemented |
 
 ## Support
 
-- PayPal: [paypal.me/JOHANNESWONG888](https://paypal.me/JOHANNESWONG888)
-- DuitNow / Malaysia National QR: see `assets/support-qr.jpg`
+If Rexport is useful to you, you can support its development:
+
+- [PayPal](https://paypal.me/JOHANNESWONG888)
+- DuitNow / Malaysia National QR: [`assets/support-qr.jpg`](./assets/support-qr.jpg)
 
 ## Author
 
-**Johannes Wong**
+**Johannes Wong** · [Instagram @lakeclimber](https://www.instagram.com/lakeclimber/)
 
 ## License
 
-Proprietary. All rights reserved. See `LICENSE`. Do not copy, redistribute, or reuse without written permission.
+Proprietary. All rights reserved. See [`LICENSE`](./LICENSE). Do not copy, redistribute, or reuse without written permission.
 '''
-readme_path=os.path.join(root,"README.md")
-with open(readme_path,"w",encoding="utf-8") as f: f.write(readme)
-# Remove any desktop-named PNG if present; none expected in supplied archive.
-removed=[]
-for base, dirs, files in os.walk(root):
-    for fn in files:
-        if fn.lower()=="desktop.png":
-            os.remove(os.path.join(base,fn)); removed.append(os.path.relpath(os.path.join(base,fn),root))
-# standalone README copy
-md_out="/mnt/data/README_Rexport.md"
-shutil.copy2(readme_path,md_out)
-zip_out="/mnt/data/Rexport_V12_16_1_updated.zip"
+with open(os.path.join(root,"README.md"),"w",encoding="utf-8",newline="\n") as f:
+    f.write(readme)
+md_out="/mnt/data/README_Rexport_GitHub.md"
+shutil.copy2(os.path.join(root,"README.md"),md_out)
+zip_out="/mnt/data/Rexport_V12_16_1_GitHub_ README.zip".replace(" ","")
 with zipfile.ZipFile(zip_out,"w",zipfile.ZIP_DEFLATED) as zf:
     for base, dirs, files in os.walk(work):
         for fn in files:
-            p=os.path.join(base,fn)
-            arc=os.path.relpath(p,work)
-            zf.write(p,arc)
+            path=os.path.join(base,fn)
+            zf.write(path,os.path.relpath(path,work))
 print(md_out, os.path.getsize(md_out))
 print(zip_out, os.path.getsize(zip_out))
-print("removed desktop:",removed)
