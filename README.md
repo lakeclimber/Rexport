@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="Start%20Page.gif" width="900" alt="Rexport Start Page">
+  <img src="Start%20Page.png" width="900" alt="Rexport Start Page">
 </p>
 
 Rexport is a local-first Chrome extension that turns information from social platforms, email, documents, and websites into organised, searchable data that is ready for AI-assisted work.
