@@ -1,5 +1,3 @@
-
-
 <p align="center">
   <img src="Logo.png" width="160" alt="Rexport Logo">
 </p>
@@ -26,13 +24,21 @@ Capture or import content, organise it in local archives and vaults, explore the
 
 **Requirement:** Google Chrome 111 or newer.
 
-1. Download `Rexport_V13.9.7.zip` from this repository.
+1. Download `Rexport_V15.5.5.zip` from this repository.
 2. Extract the ZIP file.
 3. Open Chrome and go to `chrome://extensions`.
 4. Turn on **Developer mode**.
 5. Click **Load unpacked** and select the extracted Rexport folder containing `manifest.json`.
 6. Optional: pin **Rexport** from Chrome's Extensions menu.
 7. After changing the extension files, click the reload icon on its extension card.
+
+## Release 15.5.5
+
+- Consistent incoming DM alignment with avatars at the end of message groups.
+- Same-tab navigation between archive, dashboard and AI Bridge.
+- Reel links open the original Instagram reel; available captured previews remain visible. Offline video playback is not supported.
+- Phone-link capture preserves visible numbers. Existing AI prompt phone masking is unchanged.
+- Includes the prior 15.5.4 rescan and deletion repairs. Live Instagram verification remains pending.
 
 ## Features
 
